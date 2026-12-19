@@ -11,4 +11,4 @@ export default async () => {
   } catch (e) { res = "fetch-error " + String(e); }
   return new Response(JSON.stringify({ body, res }), { headers: { "Content-Type": "application/json" } });
 };
-export const config = { path: "/api/debug" };
+export const config = { path: "/dbg" };
